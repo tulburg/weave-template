@@ -1,0 +1,35 @@
+{
+  "name": "weave-template",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "build:weave": "pnpm -C ../Weave/express build && pnpm -C ../Weave/jsonwebtoken build && pnpm -C ../Weave/mongoose build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "jsnative",
+  "license": "ISC",
+  "packageManager": "pnpm@10.8.0",
+  "dependencies": {
+    "@weave-protocol/express": "link:../Weave/express",
+    "@weave-protocol/jsonwebtoken": "link:../Weave/jsonwebtoken",
+    "@weave-protocol/mongoose": "link:../Weave/mongoose",
+    "cors": "^2.8.6",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.3",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/jsonwebtoken": "^9.0.10"
+  }
+}
